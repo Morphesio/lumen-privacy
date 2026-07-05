@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen — Polityka prywatności</title>
+<style>
+  :root { --bg:#07100e; --card:#0d1a17; --border:#1c2b27; --text:#e8f0ed; --dim:#8aa39c; --accent:#37d0a8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
+  .wrap { max-width:760px; margin:0 auto; padding:40px 20px 80px; }
+  header { display:flex; align-items:center; gap:12px; margin-bottom:8px; }
+  .logo { width:40px; height:40px; border-radius:12px; background:linear-gradient(135deg,#37d0a8,#7a72cb); }
+  h1 { font-size:28px; margin:0; }
+  .sub { color:var(--dim); font-size:14px; margin:2px 0 28px; }
+  h2 { font-size:19px; margin:32px 0 10px; color:var(--accent); }
+  p, li { color:var(--text); font-size:15.5px; }
+  ul { padding-left:20px; }
+  a { color:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; margin:14px 0; }
+  .muted { color:var(--dim); font-size:13.5px; }
+  code { background:#12211d; padding:2px 6px; border-radius:6px; font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="logo"></div><h1>Lumen — Polityka prywatności</h1></header>
+  <div class="sub">Ostatnia aktualizacja: lipiec 2026 · Administrator: Morphesio</div>
+
+  <div class="card">
+    <p>Niniejsza polityka opisuje, jakie dane osobowe przetwarza aplikacja <b>Lumen</b> (natywny klient czatu AI na iOS i Android), w jakim celu, na jakiej podstawie prawnej oraz jakie prawa Ci przysługują — zgodnie z RODO (rozporządzenie UE 2016/679).</p>
+  </div>
+
+  <h2>1. Administrator danych</h2>
+  <p>Administratorem danych jest <b>Morphesio</b>. Kontakt w sprawach ochrony danych: <a href="mailto:kontakt@morx.pl">kontakt@morx.pl</a>.</p>
+
+  <h2>2. Jakie dane przetwarzamy</h2>
+  <ul>
+    <li><b>Dane konta</b> — adres e-mail, nazwa użytkownika, zaszyfrowane hasło.</li>
+    <li><b>Treść rozmów</b> — wiadomości, które wysyłasz do modeli AI, oraz odpowiedzi. <b>Treść może zawierać dane szczególnej kategorii (art. 9 RODO)</b>, jeśli sam je wprowadzisz — dlatego przetwarzamy ją wyłącznie na podstawie Twojej <b>wyraźnej zgody</b>.</li>
+    <li><b>Załączniki</b> — zdjęcia i pliki dołączone do rozmów.</li>
+    <li><b>Dane techniczne zużycia</b> — liczba tokenów, wybrany model, koszt, znaczniki czasu (do rozliczeń i limitów planu).</li>
+    <li><b>Nagrania głosowe</b> — jeśli korzystasz z dyktowania (STT), audio jest przekazywane do transkrypcji i nie jest trwale przechowywane po jej wykonaniu.</li>
+  </ul>
+
+  <h2>3. Cele i podstawy prawne</h2>
+  <ul>
+    <li>Świadczenie usługi czatu, głosu i generowania obrazów — <code>art. 6 ust. 1 lit. b</code> (umowa).</li>
+    <li>Przetwarzanie treści rozmów, które mogą zawierać dane wrażliwe — <code>art. 9 ust. 2 lit. a</code> (wyraźna zgoda).</li>
+    <li>Rozliczenia, limity, bezpieczeństwo — <code>art. 6 ust. 1 lit. f</code> (uzasadniony interes).</li>
+  </ul>
+
+  <h2>4. Odbiorcy i dostawcy (podmioty przetwarzające)</h2>
+  <p>Aby dostarczyć funkcje AI, przekazujemy niezbędne dane do zaufanych dostawców. Klucze API pozostają wyłącznie na naszym serwerze.</p>
+  <ul>
+    <li><b>OpenRouter</b> oraz podłączeni dostawcy modeli (np. OpenAI, Google, Anthropic, Mistral) — przetwarzanie zapytań czatu. Konfigurujemy <code>data_collection=deny</code> tam, gdzie to możliwe.</li>
+    <li><b>OpenAI</b> — transkrypcja mowy (STT) oraz generowanie obrazów.</li>
+    <li><b>ElevenLabs</b> — synteza mowy (TTS).</li>
+    <li><b>Brave Search</b> — wyszukiwanie w internecie (gdy funkcja jest włączona).</li>
+  </ul>
+  <p class="muted">Część dostawców może przetwarzać dane poza EOG (np. USA). Transfer odbywa się na podstawie standardowych klauzul umownych (SCC) i/lub ram Data Privacy Framework.</p>
+
+  <h2>5. Okres przechowywania</h2>
+  <p>Rozmowy i załączniki przechowujemy do czasu ich usunięcia przez Ciebie lub usunięcia konta. Dane rozliczeniowe zużycia przechowujemy przez okres wymagany do rozliczeń i obowiązków prawnych.</p>
+
+  <h2>6. Twoje prawa</h2>
+  <ul>
+    <li>Dostęp do danych i ich kopii (<b>eksport rozmowy do JSON</b> dostępny w aplikacji).</li>
+    <li>Sprostowanie, ograniczenie i sprzeciw.</li>
+    <li><b>Usunięcie</b> — pojedynczych rozmów lub całego konta wraz z danymi.</li>
+    <li>Wycofanie zgody w dowolnym momencie (bez wpływu na wcześniejsze przetwarzanie).</li>
+    <li>Skarga do organu nadzorczego (w Polsce: Prezes UODO).</li>
+  </ul>
+
+  <h2>7. Bezpieczeństwo</h2>
+  <p>Hasła są haszowane, transmisja szyfrowana (TLS), a sekrety (klucze API dostawców) przechowywane wyłącznie po stronie serwera. Dostęp do panelu administracyjnego jest ograniczony rolą administratora.</p>
+
+  <h2>8. Kontakt</h2>
+  <p>Pytania dotyczące prywatności: <a href="mailto:kontakt@morx.pl">kontakt@morx.pl</a>. Aktualna wersja tej polityki jest zawsze dostępna pod adresem <a href="https://morphesio.github.io/lumen-privacy/">morphesio.github.io/lumen-privacy</a>.</p>
+</div>
+</body>
+</html>
